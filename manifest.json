@@ -1,0 +1,25 @@
+{
+  "name": "Nimbrix — Catálogo por encargo",
+  "short_name": "Nimbrix",
+  "description": "Catálogo online de Nimbrix en La Banda y Santiago del Estero. Elegí tus productos y consultá disponibilidad por WhatsApp.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#012b4f",
+  "lang": "es-AR",
+  "icons": [
+    {
+      "src": "logo-nimbrix.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "logo-nimbrix.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

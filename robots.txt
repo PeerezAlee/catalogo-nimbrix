@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peerezalee.github.io/catalogo-nimbrix/sitemap.xml
