@@ -12,7 +12,7 @@
     nombreTienda: "Nimbrix",
     subtitulo: "Catálogo por encargo",
     whatsapp: "5493856162392",
-    csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQAAHBxxez1y_o0_mRqxxMCpXUZmGX4RUTyejVy3KXkyfc7D-eYvTXWi76fxi_2rTAaxzky4BborLdG/pub?gid=2127525978&single=true&output=csv",
+    csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSZZyVymKs-JYxBiOBuinCx-HEoVMbGq2i8XuTo7lkRO1Wx2cFUuLzrDwy0GhckaflDvUhq-qpvHfJ0/pub?gid=0&single=true&output=csv",
     fallbackJsonUrl: "fallback.json",
     instagramUrl: "https://www.instagram.com/Nimbrix_alemica/",
     instagramUsuario: "@Nimbrix_alemica",
